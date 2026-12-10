@@ -1,0 +1,351 @@
+Los primitivos retóricos de Schopenhauer
+Una gramática para entender la discusión moderna
+Arthur Schopenhauer escribió El arte de tener razón como una especie de manual cínico para ganar discusiones, incluso cuando no se tiene razón. Su libro suele leerse como una lista de 38 estratagemas erísticas. Pero debajo de ese catálogo hay algo más interesante: un pequeño conjunto de operaciones elementales que se repiten, se combinan y explican tanto los trucos clásicos como muchas discusiones actuales en redes, tertulias y medios.
+
+No son “falacias” en sentido estricto, sino primitivos retóricos: movimientos básicos con los que se construyen falacias, encuadres y tácticas de discusión. Estos serían nueve.
+
+1. Selección y énfasis
+Qué es: destacar unos aspectos de la realidad y ocultar o minimizar otros. Es la base del encuadre y de muchas generalizaciones.
+
+Ejemplo: presentar una subida de tarifa como “un aumento del 20%” o como “solo 2 céntimos por kilovatio”. Ambas cosas pueden ser ciertas, pero seleccionan marcos emocionales distintos.
+
+Derivados: parte por el todo, generalización apresurada, hombre de paja, titular sesgado. La estratagema 1 de Schopenhauer —ampliar la afirmación del rival para atacarla mejor— es una variante.
+
+2. Ambigüedad y equívoco
+Qué es: explotar la falta de precisión del lenguaje. Se juega con varios significados de una palabra o se cambia de sentido a mitad de la discusión.
+
+Ejemplo: discutir sobre “libertad” mezclando libertad económica, libertad civil y libertad de expresión como si fueran lo mismo. O usar “natural” para pasar de “no artificial” a “bueno por naturaleza”.
+
+Derivados: resignificación, definición persuasiva, equívoco, cambio de sentido. Las estratagemas 2 y 3 apuntan directamente a esto.
+
+3. Presuposición
+Qué es: introducir una idea como si ya estuviera aceptada, sin discutirla. La forma más pura es la pregunta cargada.
+
+Ejemplo: “¿Por qué sigue usted ocultando los datos?”. La pregunta no pide explicación: presupone que los oculta. Si respondes, ya has entrado en su marco.
+
+Derivados: pregunta cargada, presupuesto implícito, carga de la prueba encubierta. Schopenhauer dedica varias estratagemas “erotemáticas” —del arte de preguntar— a este tipo de trampas.
+
+4. Personalización
+Qué es: desplazar el ataque del argumento a la persona que lo sostiene. No se refuta la idea: se desacredita a quien la dice.
+
+Ejemplo: “No puedes hablar de economía porque quebraste una empresa”. Aunque fuera cierto, no refuta su argumento económico.
+
+Derivados: ad hominem, envenenar el pozo, argumento genético. La estratagema 38, el argumentum ad personam, es el caso extremo: cuando ya no queda argumento, se insulta.
+
+5. Dicotomización
+Qué es: reducir una situación compleja a dos opciones, normalmente extremas y enfrentadas. Se elimina el espacio intermedio.
+
+Ejemplo: “O estás con la reforma o estás contra los jóvenes”. Es un falso dilema: se puede estar a favor de los jóvenes y en contra de esa reforma concreta.
+
+Derivados: falso dilema, polarización, “o conmigo o contra mí”.
+
+6. Carga de la prueba
+Qué es: invertir la obligación de demostrar. En vez de probar la propia tesis, se exige al rival que refute la contraria.
+
+Ejemplo: “Demuéstrame que no hay fraude”. Quien afirma que hay fraude debería probarlo; si no, se está desplazando la carga.
+
+Derivados: desplazamiento de la carga, argumento ad ignorantiam, agotamiento del oponente a base de exigencias.
+
+7. Diversión
+Qué es: cambiar de tema o de frente de ataque cuando la discusión se pone difícil. No se responde al argumento: se introduce otro.
+
+Ejemplo: alguien es pillado en una contradicción y responde: “Y qué me dices de lo que hizo el otro partido en 2012”. La estratagema 29 es exactamente esto: la diversión.
+
+Derivados: whataboutism, cambio de tema, ataque lateral, anécdota distractora.
+
+8. Activación emocional
+Qué es: mover el ánimo —miedo, indignación, orgullo, esperanza— para que la razón no opere con calma. No selecciona ni presupone: activa.
+
+Ejemplo: “¿Hasta cuándo vamos a permitir que arruinen el futuro de nuestros hijos?”. No hay dato ni argumento: hay una emoción que prepara el terreno.
+
+Derivados: apelación al miedo, a la indignación, al orgullo, catastrofismo, hipérbole emocional. Las estratagemas 28, 35 y 37 de Schopenhauer tienen mucho de esto.
+
+9. Autoridad
+Qué es: apelar a una fuente externa de prestigio para no argumentar. No atacas a la persona: usas el prestigio de otro para cerrar la discusión.
+
+Ejemplo: “Lo dijo este experto, así que es verdad”. El problema no es citar expertos, sino usarlos como sustituto de la argumentación.
+
+Derivados: ad verecundiam, apelación a la autoridad, sello de prestigio. Se combina muy bien con presuposición: “como es experto, lo que dice no necesita prueba”.
+
+Cómo se combinan
+Lo interesante es que casi ninguna discusión real usa un solo primitivo. Se mezclan.
+
+Ejemplo 1: pregunta cargada + autoridad + emoción
+“¿Hasta cuándo vamos a permitir que estos expertos ideologizados arruinen a nuestros jóvenes?”
+Aquí hay presuposición (“nos están arruinando”), autoridad desacreditada (“expertos ideologizados”) y activación emocional (“nuestros jóvenes”).
+
+Ejemplo 2: selección + parte por el todo
+“Un caso de fraude demuestra que todo el sistema es corrupto”. Se selecciona un caso y se generaliza al todo.
+
+Ejemplo 3: resignificación + dicotomía
+“Esto no es un impuesto, es una contribución solidaria; o estás con la solidaridad o con el egoísmo”. Se cambia el nombre y se reduce el debate a dos bandos morales.
+
+Ejemplo 4: personalización + diversión
+“No hablemos de mi propuesta; tú tienes un conflicto de interés”. Se ataca a la persona y se cambia el foco.
+
+Cierre
+Schopenhauer no hablaba de “primitivos”, pero su libro funciona como una caja de herramientas. Esas herramientas se pueden descomponer en nueve operaciones básicas: seleccionar, equivocar, presuponer, personalizar, dicotomizar, desplazar la carga, divertir, emocionar y apelar a la autoridad.
+
+El ecosistema moderno —algoritmos, memes, titulares, redes— no inventa estos movimientos: los recombina, los acelera y los amplifica. Por eso El arte de tener razón sigue siendo útil: no explica todo el ecosistema, pero sí la gramática elemental con la que se construye buena parte de la discusión contemporánea.
+
+
+============================================================
+ESQUEMA AMPLIADO: PRIMITIVOS Y TÁCTICAS RETÓRICAS
+============================================================
+
+CAPAS DEL SISTEMA
+------------------------------------------------------------
+1. PRIMITIVOS: operaciones elementales (15).
+2. TÁCTICAS: combinaciones concretas de primitivos.
+3. ESTRATAGEMAS: herramientas específicas de Schopenhauer
+   y falacias clásicas.
+
+Nota: los primitivos no son falacias en sí; son movimientos
+básicos. Las falacias y estratagemas son combinaciones de ellos.
+
+============================================================
+BLOQUE 1: PRIMITIVOS CLÁSICOS (9)
+============================================================
+
+------------------------------------------------------------
+1. SELECCIÓN Y ÉNFASIS
+------------------------------------------------------------
+Operación: Destacar unos aspectos y ocultar otros.
+Ejemplo: "Solo son 2 céntimos" frente a "un 20% más".
+Tácticas:
+- Generalización apresurada
+- Parte por el todo (sinécdoque)
+- Hombre de paja (seleccionar la versión débil del rival)
+- Minimización / dramatización
+- Sacar de contexto
+- Titular sesgado
+
+------------------------------------------------------------
+2. AMBIGÜEDAD / EQUÍVOCO
+------------------------------------------------------------
+Operación: Jugar con varios sentidos de una palabra.
+Ejemplo: Usar "libertad" económica, civil y de expresión como
+si fueran lo mismo.
+Tácticas:
+- Resignificación
+- Definición persuasiva
+- Equívoco (misma palabra, distinto sentido)
+- Cambio de sentido a mitad de discusión
+- Vaguedad calculada
+
+------------------------------------------------------------
+3. PRESUPOSICIÓN
+------------------------------------------------------------
+Operación: Introducir una idea como ya aceptada.
+Ejemplo: "¿Por qué sigue ocultando los datos?"
+Tácticas:
+- Pregunta cargada
+- Presupuesto existencial ("los verdaderos patriotas...")
+- Presupuesto valorativo ("el régimen corrupto...")
+- Carga de la prueba encubierta
+- Pregunta compleja (varias presuposiciones)
+
+------------------------------------------------------------
+4. PERSONALIZACIÓN
+------------------------------------------------------------
+Operación: Atacar a quien habla, no al argumento.
+Ejemplo: "No puedes hablar de economía porque quebraste."
+Tácticas:
+- Ad hominem circunstancial
+- Envenenar el pozo
+- Argumento genético (descalificar por el origen)
+- Tu quoque ("y tú más")
+- Insulto directo (argumentum ad personam)
+
+------------------------------------------------------------
+5. DICOTOMIZACIÓN
+------------------------------------------------------------
+Operación: Reducir todo a dos opciones extremas.
+Ejemplo: "O estás con la reforma o contra los jóvenes."
+Tácticas:
+- Falso dilema
+- Polarización "o conmigo o contra mí"
+- Exclusión del término medio
+- Dicotomía moral (bueno/malo)
+
+------------------------------------------------------------
+6. CARGA DE LA PRUEBA
+------------------------------------------------------------
+Operación: Invertir la obligación de demostrar.
+Ejemplo: "Demuéstrame que no hay fraude."
+Tácticas:
+- Ad ignorantiam (ausencia de prueba como prueba)
+- Desplazamiento de la carga
+- Agotamiento del rival a base de exigencias
+- Exigir prueba imposible
+
+------------------------------------------------------------
+7. DIVERSIÓN
+------------------------------------------------------------
+Operación: Cambiar de tema o de frente de ataque.
+Ejemplo: "¿Y lo que hizo el otro partido en 2012?"
+Tácticas:
+- Whataboutism ("y tú más")
+- Cambio de tema
+- Ataque lateral
+- Anécdota distractora
+- Red herring (pista falsa)
+
+------------------------------------------------------------
+8. ACTIVACIÓN EMOCIONAL
+------------------------------------------------------------
+Operación: Mover el ánimo para que la razón no opere.
+Ejemplo: "¿Hasta cuándo permitiremos que arruinen a nuestros
+hijos?"
+Tácticas:
+- Apelación al miedo
+- Apelación a la indignación
+- Apelación al orgullo
+- Apelación a la esperanza
+- Culpa y vergüenza
+- Catastrofismo
+- Hipérbole emocional
+
+------------------------------------------------------------
+9. AUTORIDAD
+------------------------------------------------------------
+Operación: Apelar a una fuente externa para no argumentar.
+Ejemplo: "Lo dijo este experto, así que es verdad."
+Tácticas:
+- Ad verecundiam (autoridad como cierre)
+- Sello de prestigio
+- Cita de autoridad fuera de contexto
+- Autoridad falsa o inventada
+- Apelación a la tradición o a la mayoría
+
+============================================================
+BLOQUE 2: PRIMITIVOS AÑADIDOS (6)
+============================================================
+
+------------------------------------------------------------
+10. REIFICACIÓN / COSIFICACIÓN
+------------------------------------------------------------
+Operación: Tratar un concepto abstracto como si fuera una
+cosa concreta, con voluntad o existencia propia.
+Ejemplo: "El mercado dice", "la ciencia ha decidido",
+"la historia nos enseña".
+Tácticas:
+- Personificación de entidades abstractas
+- Atribuir intención a sistemas
+- Convertir una metáfora en realidad
+- Fetichismo del dato o del concepto
+
+------------------------------------------------------------
+11. FALSA CAUSALIDAD
+------------------------------------------------------------
+Operación: Implicar un vínculo causal que no está probado.
+Ejemplo: "Desde que llegó este gobierno, subió el paro;
+luego su política causó el paro."
+Tácticas:
+- Post hoc ergo propter hoc (después, luego, por tanto)
+- Correlación tomada como causalidad
+- Causa única para fenómeno complejo
+- Cadena causal sin eslabones justificados
+
+------------------------------------------------------------
+12. PENDIENTE RESBALADIZA
+------------------------------------------------------------
+Operación: Encadenar consecuencias sin justificar los
+eslabones intermedios.
+Ejemplo: "Si permitimos esto, mañana pedirán aquello y al
+final se hundirá el país."
+Tácticas:
+- Cadena de consecuencias extremas
+- "Si cedemos ahora, después será peor"
+- Amplificación del primer paso
+- Catastrofismo secuencial
+
+------------------------------------------------------------
+13. FALSA ANALOGÍA
+------------------------------------------------------------
+Operación: Comparar dos cosas que solo se parecen en lo
+superficial, como si fueran equivalentes.
+Ejemplo: "Gobernar un país es como gestionar una empresa."
+Tácticas:
+- Analogía superficial
+- Comparación emotiva
+- Metáfora que sustituye al argumento
+- Analogía histórica forzada
+
+------------------------------------------------------------
+14. REPETICIÓN / INSISTENCIA
+------------------------------------------------------------
+Operación: Convertir la reiteración en aparente verdad.
+Ejemplo: Repetir un eslogan hasta que suene obvio.
+Tácticas:
+- Verdad por reiteración
+- Eslogan pegadizo
+- Repetición de una premisa no demostrada
+- Martilleo de una etiqueta
+
+------------------------------------------------------------
+15. RITMO Y SATURACIÓN
+------------------------------------------------------------
+Operación: Controlar el tempo del discurso para que el
+interlocutor no pueda procesar o responder.
+Ejemplo: Hablar rápido, interrumpir, lanzar muchos datos
+seguidos sin pausa.
+Tácticas:
+- Interrupción constante
+- Saturación de datos
+- Hablar rápido y sin pausas
+- Cambio rápido de tema antes de que se responda
+- Monopolio del turno de palabra
+
+============================================================
+COMBINACIONES TÍPICAS
+============================================================
+
+- Pregunta cargada + autoridad + emoción:
+  "¿Hasta cuándo permitiremos que estos expertos ideologizados
+  arruinen a nuestros jóvenes?"
+
+- Selección + parte por el todo:
+  "Un caso de fraude demuestra que todo el sistema es corrupto."
+
+- Resignificación + dicotomía:
+  "No es un impuesto, es una contribución solidaria; o estás con
+  la solidaridad o con el egoísmo."
+
+- Personalización + diversión:
+  "No hablemos de mi propuesta; tú tienes un conflicto de interés."
+
+- Falsa causalidad + pendiente resbaladiza:
+  "Si permitimos esto, mañana pedirán aquello y al final se
+  hundirá el país."
+
+- Reificación + autoridad:
+  "El mercado ya ha hablado; no hay nada que discutir."
+
+============================================================
+CHECKLIST RÁPIDA PARA ANALIZAR UN DISCURSO
+============================================================
+
+1. ¿Qué se destaca y qué se oculta? (Selección)
+2. ¿Hay palabras ambiguas o resignificadas? (Ambigüedad)
+3. ¿Qué se presupone sin demostrar? (Presuposición)
+4. ¿Se ataca a la persona o al argumento? (Personalización)
+5. ¿Se reduce el debate a dos opciones? (Dicotomización)
+6. ¿Quién tiene la carga de la prueba? (Carga)
+7. ¿Se cambia de tema cuando aprieta? (Diversión)
+8. ¿Qué emoción se activa? (Emoción)
+9. ¿Se usa una autoridad como sustituto del argumento? (Autoridad)
+10. ¿Se trata un concepto abstracto como una cosa? (Reificación)
+11. ¿Se implica una causalidad no probada? (Falsa causalidad)
+12. ¿Se encadenan consecuencias extremas sin justificar? (Pendiente)
+13. ¿Se compara con algo solo superficialmente parecido? (Falsa analogía)
+14. ¿Se repite hasta que suene verdad? (Repetición)
+15. ¿Se controla el ritmo para que no se pueda responder? (Ritmo)
+
+============================================================
+CIERRE
+============================================================
+Schopenhauer no formuló estos "primitivos", pero su libro se
+deja reducir a ellos. El ecosistema moderno no inventa los
+movimientos: los recombina, acelera y amplifica.
+
